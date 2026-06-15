@@ -1,0 +1,10 @@
+venv/
+target/
+dbt_packages/
+logs/
+*.duckdb
+.DS_Store
+__pycache__/
+data/*.csv
+data/*.json
+dbt_airbnb/airbnb_dbt/airbnb.duckdb
